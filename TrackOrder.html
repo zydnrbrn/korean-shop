@@ -1,26 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-     <link href="style.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="style.css" rel="stylesheet">
     <title>Track Order - JIPPY</title>
-  <header class="bg-white shadow">
-    <div class="max-w-7xl  mx-auto flex items-center justify-between p-4">
-      <img src="assets/LOGO.png" alt="Jippy" class="w-[64px] h-[64px]">
-      <nav class="flex gap-10 items-center">
-        <a href="menu.html" class="text-black font-medium cursor-pointer hover:bg-[#fff2c9] hover:text-black rounded-lg transition duration-300 px-4 py-1">Dashboard</a>
-        <a href="preorder.html" class="text-black font-medium cursor-pointer hover:bg-[#fff2c9] hover:text-black rounded-lg transition duration-300 px-4 py-1">Pre-Order</a>
-        <a href="#" class="bg-[#FDE7A1] px-4 py-1 rounded-lg font-medium border border-black">My Order</a>
-        <a href="livechat.html" class="text-black font-medium cursor-pointer hover:bg-[#fff2c9] hover:text-black rounded-lg transition duration-300 px-4 py-1">Live Chat</a>
-      </nav>
-      <div class="flex gap-4 items-center">
-        <button><img src="assets/notif.png" alt="Notifikasi" class="w-[22px]"></button>
-        <button><img src="assets/profil.png" alt="Akun" class="w-[24px]"></button>
-      </div>
-    </div>
-  </header>
+    <header class="bg-white shadow">
+        <div class="max-w-7xl  mx-auto flex items-center justify-between p-4">
+            <img src="assets/LOGO.png" alt="Jippy" class="w-[64px] h-[64px]">
+            <nav class="flex gap-10 items-center">
+                <a href="menu.html"
+                    class="text-black font-medium cursor-pointer hover:bg-[#fff2c9] hover:text-black rounded-lg transition duration-300 px-4 py-1">Dashboard</a>
+                <a href="preorder.html"
+                    class="text-black font-medium cursor-pointer hover:bg-[#fff2c9] hover:text-black rounded-lg transition duration-300 px-4 py-1">Pre-Order</a>
+                <a href="#" class="bg-[#FDE7A1] px-4 py-1 rounded-lg font-medium border border-black">My Order</a>
+                <a href="LiveChat.html"
+                    class="text-black font-medium cursor-pointer hover:bg-[#fff2c9] hover:text-black rounded-lg transition duration-300 px-4 py-1">Live
+                    Chat</a>
+            </nav>
+            <div class="flex gap-4 items-center">
+                <button><img src="assets/notif.png" alt="Notifikasi" class="w-[22px]"></button>
+                <button><img src="assets/profil.png" alt="Akun" class="w-[24px]"></button>
+            </div>
+        </div>
+    </header>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -42,7 +47,7 @@
         .navbar .logo {
             font-size: 24px;
             font-weight: bold;
-            color: #ff69b4; 
+            color: #ff69b4;
             display: flex;
             align-items: center;
         }
@@ -175,16 +180,16 @@
             font-weight: 700;
         }
 
-        .order-card .product-details .delivery-info .delivery-status-detail { 
-        display: flex; 
-        align-items: center; 
-        gap: 8px; 
+        .order-card .product-details .delivery-info .delivery-status-detail {
+            display: flex;
+            align-items: center;
+            gap: 8px;
         }
 
-        .order-card .product-details .delivery-info .delivery-truck-icon { 
-        height: 24px; 
-        width: 28px;
-        object-fit: contain; 
+        .order-card .product-details .delivery-info .delivery-truck-icon {
+            height: 24px;
+            width: 28px;
+            object-fit: contain;
         }
 
         .order-card .status-and-actions {
@@ -200,16 +205,19 @@
             font-size: 15px;
             font-weight: 700;
         }
+
         .order-card .status-and-actions .status.dikirim {
-            color: #ff69b4; 
+            color: #ff69b4;
             font-weight: 700;
         }
+
         .order-card .status-and-actions .status.proses {
-            color: #ff69b4; 
+            color: #ff69b4;
             font-weight: 700;
         }
+
         .order-card .status-and-actions .status.selesai {
-            color: #ff69b4; 
+            color: #ff69b4;
             font-weight: 700;
         }
 
@@ -232,7 +240,7 @@
             padding: 8px 15px;
             cursor: pointer;
             font-size: 15px;
-            font-weight:700;
+            font-weight: 700;
             transition: background-color 0.3s;
             border-radius: 4px;
         }
@@ -240,7 +248,7 @@
         .order-card .status-and-actions button.secondary {
             background-color: #FF96B5;
             color: #FFE8EF;
-            font-weight:700;
+            font-weight: 700;
             font-size: 15px;
             border-radius: 4px;
         }
@@ -250,16 +258,16 @@
         }
 
         .order-card .status-and-actions button.buy-again {
-        background-color: #fff; 
-        color: #000000; 
-        border: 1px solid #E2DBFF; 
-        font-weight:700;
-        font-size: 15px;
-        border-radius: 4px;
+            background-color: #fff;
+            color: #000000;
+            border: 1px solid #E2DBFF;
+            font-weight: 700;
+            font-size: 15px;
+            border-radius: 4px;
         }
 
         .footer {
-            background-color: #ffe0ee; 
+            background-color: #ffe0ee;
             padding: 20px 40px;
             display: flex;
             justify-content: space-between;
@@ -290,6 +298,7 @@
         }
     </style>
 </head>
+
 <body>
 
     <div class="main-content">
@@ -297,9 +306,9 @@
 
         <div class="order-tabs">
             <button class="active">Semua Pesanan</button>
-            <button onclick="window.location.href='trackorder(1).html'">Dalam Proses</button>
-            <button onclick="window.location.href='trackorder(2).html'">Dalam Pengiriman</button>
-            <button onclick="window.location.href='trackorder(3).html'">Selesai</button>
+            <button onclick="window.location.href='TrackOrder(1).html'">Dalam Proses</button>
+            <button onclick="window.location.href='TrackOrder(2).html'">Dalam Pengiriman</button>
+            <button onclick="window.location.href='TrackOrder(3).html'">Selesai</button>
         </div>
 
         <div class="order-list">
@@ -346,8 +355,10 @@
                     <div class="name">Laneige Cushion</div>
                     <div class="description">13N1 IVORY, 21C1 COOL BEIGE</div>
                     <div class="delivery-info">
-                      <div class="delivery-status-detail">
-                        <img src="assets/Truck.svg" alt="Delivery Truck" class="delivery-truck-icon"> <span>Paket telah diterima</span> </div>
+                        <div class="delivery-status-detail">
+                            <img src="assets/Truck.svg" alt="Delivery Truck" class="delivery-truck-icon"> <span>Paket
+                                telah diterima</span>
+                        </div>
                     </div>
                 </div>
                 <div class="status-and-actions">
@@ -368,8 +379,10 @@
                     <div class="name">Slim Mini Long Sleeve Dress</div>
                     <div class="description">XS, Dusty Pink</div>
                     <div class="delivery-info">
-                      <div class="delivery-status-detail">
-                        <img src="assets/Truck.svg" alt="Delivery Truck" class="delivery-truck-icon"> <span>Paket telah diterima</span> </div>
+                        <div class="delivery-status-detail">
+                            <img src="assets/Truck.svg" alt="Delivery Truck" class="delivery-truck-icon"> <span>Paket
+                                telah diterima</span>
+                        </div>
                     </div>
                 </div>
                 <div class="status-and-actions">
@@ -386,78 +399,79 @@
     </div>
 
     <style>
-    /* Footer */
-    footer {
-      background-color: #FF96B5;
-      padding: 2 rem 1 rem;
-      font-size: 0.875rem;
-      color: white;
-    }
+        /* Footer */
+        footer {
+            background-color: #FF96B5;
+            padding: 2 rem 1 rem;
+            font-size: 0.875rem;
+            color: white;
+        }
 
-    footer .container {
-      max-width: 1200px;
-      margin: 0 auto;
-    }
+        footer .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
 
-    footer .footer-content {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
+        footer .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
 
-    footer .footer-left img {
-      width: 32px;
-      height: 32px;
-    }
+        footer .footer-left img {
+            width: 32px;
+            height: 32px;
+        }
 
-    footer .footer-left p {
-      margin-top: 1rem;
-      font-size: 0.75rem;
-    }
+        footer .footer-left p {
+            margin-top: 1rem;
+            font-size: 0.75rem;
+        }
 
-    footer .footer-right {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 0.75rem;
-    }
+        footer .footer-right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 0.75rem;
+        }
 
-    footer .footer-links {
-      display: flex;
-      gap: 1.75rem;
-      text-align: right;
-      font-size: 1rem;
-    }
+        footer .footer-links {
+            display: flex;
+            gap: 1.75rem;
+            text-align: right;
+            font-size: 1rem;
+        }
 
-    footer .footer-sub-links {
-      display: flex;
-      gap: 1rem;
-      font-size: 0.75rem;
-    }
-  </style>
+        footer .footer-sub-links {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.75rem;
+        }
+    </style>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="bg-[#FF96B5] py-4">
-    <div class="max-w-6xl container mx-auto text-sm text-white">
-      <div class="flex justify-between items-center">
-        <div class="flex item-center py-4 space-x-4">
-            <img src="assets/LOGO.png" alt="Jippy" class="w-[35px] h-[35px]">
-            <p class="mt-4 text-xs">© Jippy 2025 - All Rights Reserved</p>
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-[#FF96B5] py-4">
+        <div class="max-w-6xl container mx-auto text-sm text-white">
+            <div class="flex justify-between items-center">
+                <div class="flex item-center py-4 space-x-4">
+                    <img src="assets/LOGO.png" alt="Jippy" class="w-[35px] h-[35px]">
+                    <p class="mt-4 text-xs">© Jippy 2025 - All Rights Reserved</p>
+                </div>
+                <div class="flex flex-col items-end space-y-3">
+                    <span class="flex gap-7 text-right text-md">
+                        <a href="#" class="hover:underline cursor-pointer">Home</a>
+                        <a href="#" class="hover:underline cursor-pointer">About Us</a>
+                        <a href="#" class="hover:underline cursor-pointer">Contact Person</a>
+                    </span>
+                    <span class="flex gap-4 text-xs">
+                        <p>Terms of Use</p>
+                        <p>Privacy Policy</p>
+                        <p>Agreement</p>
+                    </span>
+                </div>
+            </div>
         </div>
-        <div class="flex flex-col items-end space-y-3">
-            <span class="flex gap-7 text-right text-md">
-                <a href="#" class="hover:underline cursor-pointer">Home</a>
-                <a href="#" class="hover:underline cursor-pointer">About Us</a>
-                <a href="#" class="hover:underline cursor-pointer">Contact Person</a>
-            </span>
-            <span class="flex gap-4 text-xs">
-                <p>Terms of Use</p>
-                <p>Privacy Policy</p>
-                <p>Agreement</p>
-            </span>
-        </div>
-      </div>
-    </div>
-  </footer>
+    </footer>
 </body>
+
 </html>
